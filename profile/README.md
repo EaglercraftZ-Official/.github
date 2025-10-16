@@ -4,5 +4,5 @@
 ### Discord: https://dsc.gg/eaglercraftz
 
 # Other related clients:
-## EaglyMC (Way Better Than This One Ofc)
-### Link: eaglymc.com
+## EaglyMC (Way Better Than This One)
+### Link: https://eaglymc.com
